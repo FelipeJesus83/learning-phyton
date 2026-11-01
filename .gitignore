@@ -1,0 +1,14 @@
+# Security & Sensitive Files
+.env
+*.env
+api_key.txt
+chave.txt
+
+# Local Database Files (Never commit user financial records)
+banco.txt
+transacoes.txt
+*.txt
+
+# Python cache
+__pycache__/
+*.pyc
