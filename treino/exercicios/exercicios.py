@@ -65,7 +65,8 @@ while True:
     print('1 - Filtrar listas')
     print('2 - Formatacao CTF')
     print('3 - Texto -- Lista')
-    print('4 - Sair')
+    print('4 - Valida senha')
+    print('5 - Sair')
     try:
         opc = int(input('Oque deseja fazer: '))
         if opc ==1:
@@ -75,6 +76,8 @@ while True:
         elif opc == 3:
             texto_lista()
         elif opc == 4:
+            valida_senha()
+        elif opc == 5:
             break
         else:
             print('Opcao ivalida!')
