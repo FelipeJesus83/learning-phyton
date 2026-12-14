@@ -28,11 +28,44 @@ def formatacao_ctf():
     print('-'*25)
     print(f'Palavra criptografada: {x}')
 
+#Exercicio 3
+def texto_lista():
+    lst = []
+    a = '10,20,30,40,50,60,70,80,90'
+    a.split(',')
+    for pedido in a:
+        int = int(pedido)
+        lst.append(int)
+    print(f'Entrada: {a}')
+    print('-'* 15)
+    print(f'Saida: {lst}')
+
+#Exercicio 4
+def valida_senha():
+    print('--- Validador de senha ---')
+    tem_maiscula = False
+    tem_numero = False
+    senha = input('Digite uma senha: ')
+
+    if len(senha) >=8:
+            for char in senha:
+                if char.isupper():
+                    tem_maiscula = True
+                if char.isdigit():
+                    tem_numero =  True
+
+    if tem_numero and tem_maiscula:
+        print('Segura')
+    else:
+        print('Fraca')
+
+
 while True:
     print('-- Exercicios --')
     print('1 - Filtrar listas')
     print('2 - Formatacao CTF')
-    print('3 - Sair')
+    print('3 - Texto -- Lista')
+    print('4 - Sair')
     try:
         opc = int(input('Oque deseja fazer: '))
         if opc ==1:
@@ -40,6 +73,8 @@ while True:
         elif opc == 2:
             formatacao_ctf()
         elif opc == 3:
+            texto_lista()
+        elif opc == 4:
             break
         else:
             print('Opcao ivalida!')
